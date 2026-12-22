@@ -1,0 +1,42 @@
+/* Neon Kart Grand Prix — page frame. The game itself is one canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05081a;
+  color: #eaf6ff;
+  font-family: "Arial Black", Arial, Helvetica, sans-serif;
+  overflow: hidden;
+}
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(1100px 620px at 50% 38%, #16235e 0%, #0a1030 55%, #05081a 100%);
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 0 0 3px #22d3ee, 0 0 42px rgba(34, 211, 238, .55),
+              0 0 90px rgba(232, 121, 249, .35);
+  background: #0b3d2e;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#hint {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  font-size: 14px;
+  letter-spacing: .12em;
+  color: #9fd8ff;
+  text-shadow: 0 2px 8px #000;
+  pointer-events: none;
+}
